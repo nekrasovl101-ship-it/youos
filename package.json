@@ -1,0 +1,13 @@
+{
+  "name": "youos",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p public && cp index.html public/index.html",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "pages": "git add -A && (git commit -m 'Обновление YouOS' || true) && git push"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  // YouOS — статический сайт на Cloudflare Workers (как «Луч» и «Волна»)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "youos",
+  "compatibility_date": "2025-09-01",
+  // перед выкладкой index.html копируется в public/ (см. package.json)
+  "assets": { "directory": "./public", "not_found_handling": "single-page-application" }
+}
